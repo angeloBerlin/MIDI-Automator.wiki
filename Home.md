@@ -26,22 +26,22 @@ Add a startup configuration file:
 
 `~Library/LaunchAgents/com.midi-automator.dev.environment.plist`
 
-`<?xml version="1.0" encoding="UTF-8"?>`
-`<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">`
-`<plist version="1.0">`
-`  <dict>`
-`    <key>Label</key>`
-`    <string>com.midi-automator.dev.environment</string>`
-`    <key>ProgramArguments</key>`
-`    <array>`
-`      <string>sh</string>`
-`      <string>-c</string>`
-`      <string>launchctl setenv MIDIAUTOMATORGIT &amp;apos;path/to/your/git/repository&amp;apos;</string>`
-`    </array>`
-`    <key>RunAtLoad</key>`
-`    <true/>`
-`    <dict/>`
-`</plist>`
+`<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.midi-automator.dev.environment</string>
+    <key>ProgramArguments</key>
+    <array>
+      <string>sh</string>
+      <string>-c</string>
+      <string>launchctl setenv MIDIAUTOMATORGIT &amp;apos;path/to/your/git/repository&amp;apos;</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <dict/>
+</plist>`
 
 Re-Login the your current user or load the configuration with:
 
