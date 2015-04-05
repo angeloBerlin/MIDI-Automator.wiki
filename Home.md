@@ -42,7 +42,8 @@ Add a startup configuration file:
     <key>RunAtLoad</key>
     <true/>
     <dict/>
-</plist>```
+</plist>
+```
 
 Re-Login the your current user or load the configuration with:
 
