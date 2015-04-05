@@ -1,4 +1,4 @@
-![component diagram](midi-automator.com/sites/default/files/component_diagram.png)
+![component diagram](http://midi-automator.com/sites/default/files/component_diagram.png)
 #Tests
 
 You can find a bunch of JUnit tests in the project "Midi Automator Tests".
