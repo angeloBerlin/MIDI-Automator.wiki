@@ -1,4 +1,4 @@
-<p><img alt="component diagram" src="/sites/default/files/component_diagram.png" title="MIDI Automator component diagram" /></p>
+<img alt="component diagram" src="/sites/default/files/component_diagram.png" title="MIDI Automator component diagram" />
 
 #Tests
 
@@ -7,7 +7,6 @@ You can find a bunch of JUnit tests in the project "Midi Automator Tests".
 ##Preconditions Windows
 
 Developed on Windows 7 x64.
-
 
 * Install the virtual MIDI driver <a href="http://nerds.de/en/download.html" target="_blank">LoopBe1</a>.
 * Set your text size to 100% when running the GUI tests on Windows.
@@ -30,19 +29,19 @@ Add a startup configuration file:
 `<?xml version="1.0" encoding="UTF-8"?>`
 `<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">`
 `<plist version="1.0">`
-  `<dict>`
-  `<key>Label</key>`
-`&nbsp;&nbsp; &nbsp;&lt;string&gt;com.midi-automator.dev.environment&lt;/string&gt;`
-`&nbsp;&nbsp; &nbsp;&lt;key&gt;ProgramArguments&lt;/key&gt;`
-`&nbsp;&nbsp; &nbsp;&lt;array&gt;`
-`&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;string&gt;sh&lt;/string&gt;`
-`&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;string&gt;-c&lt;/string&gt;`
-`&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&lt;string&gt;launchctl setenv MIDIAUTOMATORGIT &amp;apos;path/to/your/git/repository&amp;apos;&lt;/string&gt;`
-`&nbsp;&nbsp; &nbsp;&lt;/array&gt;<br />`
-`&nbsp;&nbsp; &nbsp;&lt;key&gt;RunAtLoad&lt;/key&gt;<br />`
-`&nbsp;&nbsp; &nbsp;&lt;true/&gt;<br />`
-`&lt;/dict&gt;<br />`
-`&lt;/plist&gt;`
+`  <dict>`
+`    <key>Label</key>`
+`    <string>com.midi-automator.dev.environment</string>`
+`    <key>ProgramArguments</key>`
+`    <array>`
+`      <string>sh</string>`
+`      <string>-c</string>`
+`      <string>launchctl setenv MIDIAUTOMATORGIT &amp;apos;path/to/your/git/repository&amp;apos;</string>`
+`    </array>`
+`    <key>RunAtLoad</key>`
+`    <true/>`
+`    <dict/>`
+`</plist>`
 
 Re-Login the your current user or load the configuration with:
 
