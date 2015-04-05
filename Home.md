@@ -1,5 +1,4 @@
-<img alt="component diagram" src="/sites/default/files/component_diagram.png" title="MIDI Automator component diagram" />
-
+![component diagram](midi-automator.com/sites/default/files/component_diagram.png)
 #Tests
 
 You can find a bunch of JUnit tests in the project "Midi Automator Tests".
