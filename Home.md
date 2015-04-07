@@ -4,7 +4,9 @@
 
 Run the ANT file `build.xml`.
 
-It will build an OS-specific installer to the directory `/build/<OS>` in your project. Notice that the MAC version can only be built on a Macintoch and the Windows version can only be built on a Windows system.
+It will build an OS-specific installer to the directory `/build/<OS>` in your project. 
+
+**Note:** The MAC version can only be built on a Macintoch and the Windows version can only be built on a Windows system.
 
 #Tests
 
