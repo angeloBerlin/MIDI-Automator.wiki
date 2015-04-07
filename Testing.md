@@ -1,5 +1,3 @@
-#Tests
-
 You can find a bunch of JUnit tests in the project "Midi Automator Tests". These tests assume that you have build and installed MIDI automator to the default location. 
 
 ##Libs
