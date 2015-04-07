@@ -2,15 +2,9 @@
 
 #Build
 
-Run the ANT file: 
+Run the ANT file `build.xml`.
 
-`build.xml`
-
-It will build an OS-specific installer to the directory
-
-`/build`
-
-in your project.
+It will build an OS-specific installer to the directory `/build` in your project.
 
 #Tests
 
