@@ -1,6 +1,13 @@
 ![component diagram](http://midi-automator.com/sites/default/files/component_diagram.png)
 
-#Build
+##Libs
+Add the the following libs to your classpath:
+
+``` haxe
+/lib/sikulixapi.jar
+```
+
+##Build
 
 Run the ANT file `build.xml`.
 
@@ -10,7 +17,16 @@ It will build an OS-specific installer to the directory `/build/<OS>` in your pr
 
 #Tests
 
-You can find a bunch of JUnit tests in the project "Midi Automator Tests". These tests assume that you have build and installed MIDI automator to the default location.
+You can find a bunch of JUnit tests in the project "Midi Automator Tests". These tests assume that you have build and installed MIDI automator to the default location. 
+
+##Libs
+Add the the following libs to your classpath:
+
+``` haxe
+/lib/hamcrest-core-<version>.jar
+/lib/junit-<version>.jar
+/lib/sikulixapi.jar
+```
 
 ##Preconditions Windows
 
