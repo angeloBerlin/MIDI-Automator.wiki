@@ -15,7 +15,6 @@ Developed on Windows 7 x64.
 
 * Install the virtual MIDI driver [LoopBe1](http://nerds.de/en/download.html).
 * Set your text size to 100% when running the GUI tests on Windows.
-* When running GUI tests that open&nbsp;files on Windows be sure to close all windows except your IDE and MIDI Automator.
 * Add a user environment variable %MIDIAUTOMATORGIT% pointing your git repository.
 
 ##Preconditions Macintosh
