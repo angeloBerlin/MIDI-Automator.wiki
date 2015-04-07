@@ -1,7 +1,20 @@
 ![component diagram](http://midi-automator.com/sites/default/files/component_diagram.png)
+
+#Build
+
+Run the ANT file: 
+
+`build.xml`
+
+It will build an OS-specific installer to the directory
+
+`/build`
+
+in your project.
+
 #Tests
 
-You can find a bunch of JUnit tests in the project "Midi Automator Tests".
+You can find a bunch of JUnit tests in the project "Midi Automator Tests". These tests assume that you have build and installed MIDI automator to the default location.
 
 ##Preconditions Windows
 
