@@ -9,7 +9,7 @@ Add the the following libs to your classpath:
 /lib/sikulixapi.jar
 ```
 
-##Build
+##Build - Maven 3.3.1
 
 Run the Maven file `pom.xml` with the goals `mvn clean verify`.
 
