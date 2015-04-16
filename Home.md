@@ -11,7 +11,7 @@ Add the the following libs to your classpath:
 
 ##Build
 
-Run the ANT file `build.xml`.
+Run the Maven file `pom.xml` with the phases `mvn clean verify`.
 
 It will build an OS-specific installer to the directory `/build/<OS>` in your project. 
 
