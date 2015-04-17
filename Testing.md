@@ -1,14 +1,5 @@
 You can find JUnit GUI integration tests in `src/test/java`. These tests assume that you have build and installed MIDI automator to the default location. When running the tests from eclipse, be sure to add `/Midi Automator/target/test-classes` to the run configuration's classpath of your JUnit test.
 
-##Libs
-Add the the following libs to your classpath:
-
-``` haxe
-/lib/hamcrest-core-<version>.jar
-/lib/junit-<version>.jar
-/lib/sikulixapi.jar
-```
-
 ##Preconditions Windows
 
 Developed on Windows 7 x64.
