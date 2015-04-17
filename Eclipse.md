@@ -2,7 +2,7 @@
 
 Open `Project -> Properties -> Java Build Path -> Source`.
  
-Allow output folders for source folders.
+Activate checkbox: `Allow output folders for source folders`.
 
 Add the following source folders:
 
@@ -16,3 +16,13 @@ Output folder: `Midi Automator/target/classes`
 Output folder: `Midi Automator/target/test-classes`
 
 Remove any other source folders.
+
+##Configure Maven
+
+`Window/Eclipse -> Preferences -> Maven -> Installations`
+
+Add your local installation path of Maven 3.3.1
+
+`Window/Eclipse -> Preferences -> Java -> Installed JREs -> Edit`
+
+Default VM Arguments: `-Dmaven.multiModuleProjectDirectory=$M2_HOME`
