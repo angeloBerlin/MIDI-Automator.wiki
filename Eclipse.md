@@ -19,10 +19,12 @@ Remove any other source folders.
 
 ##Configure Maven
 
+###Use correct Maven version
 `Window/Eclipse -> Preferences -> Maven -> Installations`
 
 Add your local installation path of Maven 3.3.1
 
+###Set multi project directory
 `Window/Eclipse -> Preferences -> Java -> Installed JREs -> Edit`
 
 Default VM Arguments: `-Dmaven.multiModuleProjectDirectory=$M2_HOME`
